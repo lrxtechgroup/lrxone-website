@@ -6,6 +6,20 @@ finish a unit of work here — don't just leave it to the next session to recons
 
 ---
 
+## 2026-12-13 — Hosting and payment wording now matches LRX One Hive as built
+
+Brandon chose to change the website rather than build EU hosting and PayFast EFT
+billing. LRX One Hive runs only in AWS af-south-1 (Cape Town) and bills cards
+through Paystack, with PayFast as the fallback processor. Changes:
+- privacy.html: processor table says AWS South Africa (no EU); hosting paragraph
+  says the AWS South Africa (Cape Town) region.
+- faq.html: "Where is my data hosted?" answer updated the same way.
+- refund-policy.html: refunds go back via Paystack or PayFast, whichever processed
+  the charge.
+- "Last updated" dates on the changed pages set to 13 December 2026.
+
+---
+
 ## 2026-08-29 — Reverted "Register" links back to mailto: — the real app.lrxone.com/register route is premature
 
 Follow-up to offering the stale "footer mailto link inconsistency"

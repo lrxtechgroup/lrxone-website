@@ -3,6 +3,11 @@
 Living backlog. Check items off (or move to MEMORY.md as a dated entry) as they're
 done — don't just accumulate; keep this reflecting real, current state.
 
+## 🟢 2026-12-13 — Website wording aligned with LRX One Hive
+- [x] Removed the EU hosting claim and the PayFast EFT billing claim for Hive
+      (see MEMORY.md 2026-12-13).
+
+
 ## 🟡 2026-08-29 — Dead-code/asset audit
 
 Full writeup in MEMORY.md.
